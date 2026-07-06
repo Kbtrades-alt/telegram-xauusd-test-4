@@ -1,0 +1,1 @@
+# telegram-xauusd-test-4
